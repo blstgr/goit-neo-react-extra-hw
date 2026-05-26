@@ -1,0 +1,65 @@
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border: 1px solid #dce5f2;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+.info {
+  min-width: 0;
+}
+
+.name {
+  margin: 0 0 6px;
+  color: #172033;
+  font-size: 18px;
+  font-weight: 800;
+  overflow-wrap: anywhere;
+}
+
+.number {
+  color: #52657f;
+  font-weight: 700;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.edit,
+.delete {
+  min-height: 38px;
+  border-radius: 8px;
+  padding: 0 12px;
+  font-weight: 800;
+}
+
+.edit {
+  border: 1px solid #b8c8dc;
+  color: #1d3657;
+  background: #fff;
+}
+
+.delete {
+  border: 0;
+  color: #fff;
+  background: #c2413a;
+}
+
+@media (max-width: 560px) {
+  .item {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .actions {
+    justify-content: flex-start;
+  }
+}

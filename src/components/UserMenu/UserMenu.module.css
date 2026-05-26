@@ -1,0 +1,31 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.email {
+  max-width: 220px;
+  margin: 0;
+  overflow: hidden;
+  color: #51627a;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.button {
+  min-height: 40px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 16px;
+  color: #fff;
+  background: #c2413a;
+  font-weight: 700;
+  transition: background-color 180ms ease;
+}
+
+.button:hover,
+.button:focus {
+  background: #9f2f2a;
+}

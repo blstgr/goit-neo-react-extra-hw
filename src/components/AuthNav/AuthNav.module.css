@@ -1,0 +1,29 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.link {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #c8d5e7;
+  border-radius: 8px;
+  padding: 0 16px;
+  color: #1d3657;
+  font-weight: 700;
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease;
+}
+
+.link:hover,
+.link:focus,
+.active {
+  border-color: #0b6bcb;
+  color: #0b6bcb;
+  background: #eaf4ff;
+}

@@ -1,0 +1,55 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(18, 34, 56, 0.42);
+}
+
+.modal {
+  width: min(420px, 100%);
+  border-radius: 8px;
+  padding: 24px;
+  background: #fff;
+  box-shadow: 0 24px 80px rgba(18, 34, 56, 0.22);
+}
+
+.title {
+  margin: 0 0 10px;
+  font-size: 22px;
+}
+
+.text {
+  margin: 0;
+  color: #52657f;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.cancel,
+.confirm {
+  min-height: 40px;
+  border-radius: 8px;
+  padding: 0 16px;
+  font-weight: 800;
+}
+
+.cancel {
+  border: 1px solid #c8d5e7;
+  color: #1d3657;
+  background: #fff;
+}
+
+.confirm {
+  border: 0;
+  color: #fff;
+  background: #c2413a;
+}

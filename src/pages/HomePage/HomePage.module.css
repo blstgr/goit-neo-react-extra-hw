@@ -1,0 +1,45 @@
+.hero {
+  display: grid;
+  min-height: calc(100vh - 152px);
+  align-items: center;
+  padding: 56px 0;
+}
+
+.content {
+  width: min(760px, 100%);
+}
+
+.label {
+  margin: 0 0 14px;
+  color: #0b6bcb;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  color: #122238;
+  font-size: clamp(40px, 8vw, 76px);
+  line-height: 1.02;
+}
+
+.text {
+  max-width: 640px;
+  margin: 24px 0 0;
+  color: #4f6179;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+.link {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 32px;
+  border-radius: 8px;
+  padding: 0 20px;
+  color: #fff;
+  background: #0b6bcb;
+  font-weight: 800;
+}

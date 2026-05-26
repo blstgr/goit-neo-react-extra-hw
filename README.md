@@ -4,6 +4,13 @@
 Застосунок створено на Vite та React і працює з приватною колекцією контактів
 через бекенд [connections-api.goit.global](https://connections-api.goit.global/).
 
+## Посилання для здачі
+
+- Вихідні файли:
+  [https://github.com/blstgr/goit-neo-react-extra-hw](https://github.com/blstgr/goit-neo-react-extra-hw)
+- Робоча сторінка:
+  [https://goit-neo-react-extra-hw-nine.vercel.app](https://goit-neo-react-extra-hw-nine.vercel.app)
+
 ## Можливості
 
 - реєстрація, логін, логаут і відновлення користувача за JWT;
